@@ -4,6 +4,8 @@ Inscrições, pagamentos (confirmação manual), check-in de kits, resultados e 
 
 **Next.js 16 (App Router) · React 19 · Tailwind CSS 4 · TypeScript · Prisma 7 · Supabase (Postgres, Auth, Storage) · Vercel**
 
+![Demonstração do ConexãoSport](public/gif/conexaosport.gif)
+
 > 📋 Decisões, histórico e o que falta fazer: **[GUIA_MIGRACAO.md](GUIA_MIGRACAO.md)**.
 
 ## Ambientes
